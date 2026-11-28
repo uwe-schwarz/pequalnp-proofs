@@ -1,0 +1,12 @@
+expanded 500 states; formula nodes 146870684
+expanded 1000 states; formula nodes 244553407
+expanded 1500 states; formula nodes 309848044
+expanded 2000 states; formula nodes 357317036
+expanded 2500 states; formula nodes 371550421
+shared support 16384 truth 15731712 of 15 atoms, excess 1
+shared support 4096 truth 13370112 of 14 atoms, excess 2
+shared support 1024 truth 12730380 of 13 atoms, excess 3
+shared support 256 truth 11042864 of 12 atoms, excess 4
+shared support 64 truth 10625027 of 11 atoms, excess 5
+shared support 16 truth 9109696 of 10 atoms, excess 6
+success 1 unknown 0; memo states 2804 and formula nodes 401870091

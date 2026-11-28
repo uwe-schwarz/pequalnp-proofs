@@ -1,0 +1,4 @@
+active atoms 7, rows 6 + 8
+shared support 1 truth 86 of 8 atoms, excess 1
+shared support 1 truth 86 of 7 atoms, excess 2
+result 1 expanded 2 repeated-variable states, tested 1 1 0 cases, candidates 1 1 0, formula calls 45

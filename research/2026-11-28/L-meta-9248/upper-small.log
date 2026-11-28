@@ -1,0 +1,28 @@
+../research/2026-11-28/L-meta-9248/UpperSmall.lean:258:15: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../research/2026-11-28/L-meta-9248/UpperSmall.lean:264:15: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../research/2026-11-28/L-meta-9248/UpperSmall.lean:352:15: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+../research/2026-11-28/L-meta-9248/UpperSmall.lean:358:15: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mem_singleton] at hl
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

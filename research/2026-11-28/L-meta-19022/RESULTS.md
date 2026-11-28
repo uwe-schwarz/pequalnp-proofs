@@ -1,0 +1,7 @@
+# L-meta-19022
+
+Lean verified nearWitness, an explicit 19-gate circuit for the exact positive and negative tests in the unit. It uses the nine complementary lines as selectors and keeps the four lines through point zero. The posted bound is 18. The final theorem remains open.
+
+Lean also verified rectangleFloor for arbitrary selectors. The 52 incidences leave at least 16 required pairs after nine selectors remove at most four each. Of the 13 disjoint diagonal incidences, at least four survive. Every nonincident pair occurs in a forbidden input. Since the plane contains no incidence square, every sound rectangle has a singleton side. Counting the surviving edges and diagonals gives a sharp lower bound of 19 for unshared rectangles built on raw inputs. The lemma freePencilUnique proves a free point or line OR can lie within the neighborhood of only its selected center.
+
+For selectors on the nine complementary lines, the two-line subproblems for lines (0,12) and (10,4) have no 8-gate DAG even in the relaxed model granting all nine cross-pair point ORs. The unrestricted wiring SAT encodings in pair-sat.log and pair2-sat.log returned UNSAT. The direct circuit takes nine. For a proposed shared point OR between the two halves, 72 of 1,140 candidate unions passed the first formula screen on restricted inputs. All 72 failed when the forbidden rows with other points active were restored. The full three-line and four-line SAT runs timed out. The bounded prefix searches on the all-line and mixed selector choices found no 18-gate candidate.

@@ -1,0 +1,12 @@
+pivot 1 starts 13/48789 states 14 flats 8191 admissible dims 11,10
+origin 0 normals 8
+origin 8 normals 1 8 9
+pivot 585 starts 7/75 states 7 flats 25 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 584
+pivot 73 starts 7/27690 states 7 flats 8189 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 72
+pivot 9 starts 9/17514 states 10 flats 8190 admissible dims 11,10
+origin 0 normals 8
+origin 8 normals 1 8 9

@@ -1,0 +1,94 @@
+pivot 1 starts 48789/48789 states 0 flats 8190 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 8
+pivot 10 starts 2907/2907 states 2923 flats 1203 excluded
+pivot 1023 starts 183/183 states 298 flats 227 excluded
+pivot 11 starts 1392/1392 states 1392 flats 736 excluded
+pivot 118 starts 4/30426 states 80000 flats 90083 limit
+pivot 119 starts 1095/1095 states 1221 flats 713 excluded
+pivot 127 starts 168/168 states 288 flats 229 excluded
+pivot 14 starts 770/4236 states 80000 flats 81558 limit
+pivot 15 starts 249/249 states 721 flats 632 excluded
+pivot 1755 starts 0/0 states 0 flats 0 excluded
+pivot 1757 starts 369/369 states 524 flats 359 excluded
+pivot 1759 starts 381/381 states 409 flats 253 excluded
+pivot 1773 starts 105/105 states 105 flats 77 excluded
+pivot 1774 starts 519/519 states 519 flats 301 excluded
+pivot 1775 starts 360/360 states 360 flats 218 excluded
+pivot 1791 starts 381/381 states 381 flats 227 excluded
+pivot 1911 starts 714/714 states 714 flats 454 excluded
+pivot 1919 starts 285/285 states 285 flats 163 excluded
+pivot 2047 starts 174/174 states 190 flats 126 excluded
+pivot 219 starts 29/31794 states 80000 flats 89010 limit
+pivot 221 starts 354/354 states 354 flats 222 excluded
+pivot 223 starts 1017/1017 states 2269 flats 1830 excluded
+pivot 238 starts 1263/1263 states 1263 flats 691 excluded
+pivot 239 starts 345/345 states 345 flats 219 excluded
+pivot 255 starts 138/138 states 138 flats 86 excluded
+pivot 27 starts 430/2934 states 80000 flats 80906 limit
+pivot 29 starts 1221/1221 states 1225 flats 689 excluded
+pivot 3 starts 483/483 states 33962 flats 33765 excluded
+pivot 31 starts 126/126 states 126 flats 78 excluded
+pivot 4095 starts 0/0 states 0 flats 0 excluded
+pivot 511 starts 0/0 states 0 flats 0 excluded
+pivot 585 starts 75/75 states 0 flats 25 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 584
+pivot 586 starts 491/2025 states 80000 flats 79716 limit
+pivot 587 starts 729/729 states 2067 flats 1672 excluded
+pivot 590 starts 75/75 states 187 flats 88 excluded
+pivot 591 starts 651/651 states 64264 flats 63894 excluded
+pivot 594 starts 396/396 states 467 flats 315 excluded
+pivot 595 starts 342/342 states 342 flats 220 excluded
+pivot 596 starts 384/384 states 384 flats 234 excluded
+pivot 597 starts 204/204 states 234 flats 174 excluded
+pivot 598 starts 735/735 states 22611 flats 22089 excluded
+pivot 599 starts 1038/1038 states 1054 flats 600 excluded
+pivot 603 starts 69/69 states 97 flats 85 excluded
+pivot 605 starts 597/597 states 597 flats 371 excluded
+pivot 606 starts 156/156 states 232 flats 172 excluded
+pivot 607 starts 555/555 states 571 flats 361 excluded
+pivot 63 starts 93/93 states 982 flats 952 excluded
+pivot 630 starts 3/3 states 3 flats 3 excluded
+pivot 631 starts 147/147 states 155 flats 93 excluded
+pivot 639 starts 1143/1143 states 1294 flats 722 excluded
+pivot 667 starts 306/306 states 306 flats 164 excluded
+pivot 668 starts 333/333 states 333 flats 199 excluded
+pivot 669 starts 291/291 states 291 flats 185 excluded
+pivot 671 starts 1245/1245 states 1245 flats 705 excluded
+pivot 679 starts 1578/1578 states 1578 flats 838 excluded
+pivot 685 starts 906/906 states 56983 flats 56440 excluded
+pivot 686 starts 141/141 states 141 flats 97 excluded
+pivot 687 starts 858/858 states 858 flats 518 excluded
+pivot 7 starts 19/12294 states 80000 flats 91061 limit
+pivot 703 starts 990/990 states 990 flats 542 excluded
+pivot 73 starts 27690/27690 states 0 flats 8189 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 72
+pivot 731 starts 350/1689 states 80000 flats 80534 limit
+pivot 733 starts 264/264 states 264 flats 150 excluded
+pivot 734 starts 105/105 states 107 flats 81 excluded
+pivot 735 starts 759/759 states 759 flats 463 excluded
+pivot 74 starts 2907/2907 states 2923 flats 1203 excluded
+pivot 75 starts 1791/1791 states 1807 flats 907 excluded
+pivot 750 starts 546/546 states 546 flats 336 excluded
+pivot 751 starts 957/957 states 957 flats 577 excluded
+pivot 758 starts 129/129 states 227 flats 176 excluded
+pivot 759 starts 432/432 states 432 flats 280 excluded
+pivot 767 starts 336/336 states 336 flats 210 excluded
+pivot 78 starts 4/29058 states 80000 flats 90087 limit
+pivot 79 starts 2433/2433 states 11126 flats 9631 excluded
+pivot 83 starts 2055/2055 states 2055 flats 979 excluded
+pivot 84 starts 2595/2595 states 2595 flats 1139 excluded
+pivot 85 starts 1437/1437 states 1437 flats 745 excluded
+pivot 87 starts 1134/1134 states 1134 flats 602 excluded
+pivot 9 starts 17514/17514 states 0 flats 8189 admissible dims 11,11
+origin 0 normals 1
+origin 0 normals 8
+pivot 91 starts 795/795 states 795 flats 467 excluded
+pivot 93 starts 1614/1614 states 1614 flats 830 excluded
+pivot 94 starts 861/861 states 861 flats 509 excluded
+pivot 95 starts 411/411 states 411 flats 257 excluded
+pivot 950 starts 0/0 states 0 flats 0 excluded
+pivot 951 starts 132/132 states 140 flats 92 excluded
+pivot 959 starts 423/423 states 439 flats 277 excluded

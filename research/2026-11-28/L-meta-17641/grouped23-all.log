@@ -1,0 +1,4 @@
+active atoms 12, rows 13 + 16
+expanded 500 states; formula nodes 11952656
+expanded 1000 states; formula nodes 19661739
+result 0 expanded 1263 repeated-variable states, tested 2291009 55021 840 cases, candidates 117618 4628 212, formula calls 24387257

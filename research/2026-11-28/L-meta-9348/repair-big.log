@@ -1,0 +1,16 @@
+base certified15.txt q 7 done 3500 timeouts 0
+base certified15.txt q 8 done 3500 timeouts 3260
+base certified15.txt q 9 done 3003 timeouts 3003
+base certified15.txt q 10 done 1365 timeouts 1365
+base best-14-7104.txt q 7 done 3432 timeouts 0
+base best-14-7104.txt q 8 done 3003 timeouts 2965
+base best-14-7104.txt q 9 done 2002 timeouts 2002
+base best-14-7104.txt q 10 done 1001 timeouts 1001
+base best-14-7102.txt q 7 done 3432 timeouts 1
+base best-14-7102.txt q 8 done 3003 timeouts 2945
+base best-14-7102.txt q 9 done 2002 timeouts 2002
+base best-14-7102.txt q 10 done 1001 timeouts 1001
+base best-14-7105.txt q 7 done 3432 timeouts 0
+base best-14-7105.txt q 8 done 3003 timeouts 2963
+base best-14-7105.txt q 9 done 2002 timeouts 2002
+base best-14-7105.txt q 10 done 1001 timeouts 1001
